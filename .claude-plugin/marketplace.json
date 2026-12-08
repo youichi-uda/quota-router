@@ -1,0 +1,17 @@
+{
+  "name": "quota-router",
+  "owner": {
+    "name": "abyo software",
+    "url": "https://abyo.net"
+  },
+  "metadata": {
+    "description": "Free plugin by abyo software: one view of your AI plan quotas, and routing of whole tasks to the plan that resets soonest."
+  },
+  "plugins": [
+    {
+      "name": "quota-router",
+      "source": "./quota-router",
+      "description": "Remaining quota of Claude, Codex and Gemini (agy) in one table, routing by difficulty and reset time, and a queue that spends leftover quota before it resets."
+    }
+  ]
+}

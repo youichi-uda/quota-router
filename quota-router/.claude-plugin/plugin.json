@@ -1,0 +1,24 @@
+{
+  "name": "quota-router",
+  "displayName": "Quota Router",
+  "version": "0.1.0",
+  "description": "See what is left on your own Claude, Codex and Gemini (Antigravity CLI) plans in one table, and hand whole tasks to the plan whose quota would otherwise reset unused. Routes by task difficulty, remaining quota and time to reset; uses Gemini at high reasoning effort when it has quota to spare. Calls only the official CLIs and never touches credentials.",
+  "author": {
+    "name": "abyo software",
+    "url": "https://abyo.net"
+  },
+  "homepage": "https://github.com/abyo-software/quota-router",
+  "repository": "https://github.com/abyo-software/quota-router",
+  "license": "MIT",
+  "keywords": [
+    "quota",
+    "usage-limits",
+    "rate-limits",
+    "codex",
+    "gemini",
+    "antigravity",
+    "routing",
+    "delegation",
+    "status-line"
+  ]
+}
