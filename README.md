@@ -25,7 +25,7 @@ Each vendor can change its terms. Google staff said on the forum in November 202
 ### Install
 
 ```
-/plugin marketplace add abyo-software/quota-router
+/plugin marketplace add youichi-uda/quota-router
 /plugin install quota-router@quota-router
 ```
 
@@ -93,7 +93,7 @@ Claude Code 用の無料プラグインです。**自分の** Claude・Codex・G
 ### 入れ方
 
 ```
-/plugin marketplace add abyo-software/quota-router
+/plugin marketplace add youichi-uda/quota-router
 /plugin install quota-router@quota-router
 ```
 

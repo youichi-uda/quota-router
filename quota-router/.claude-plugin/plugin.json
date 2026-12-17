@@ -7,8 +7,8 @@
     "name": "abyo software",
     "url": "https://abyo.net"
   },
-  "homepage": "https://github.com/abyo-software/quota-router",
-  "repository": "https://github.com/abyo-software/quota-router",
+  "homepage": "https://github.com/youichi-uda/quota-router",
+  "repository": "https://github.com/youichi-uda/quota-router",
   "license": "MIT",
   "keywords": [
     "quota",
